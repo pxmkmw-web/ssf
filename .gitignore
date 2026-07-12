@@ -1,0 +1,27 @@
+# Environment variables (your bot token, client ID, DB URI, etc. - never commit these)
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Logs
+npm-debug.log*
+logs/
+*.log
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build/cache output
+dist/
+build/
+.cache/
+
+# Anything the bot writes at runtime (transcripts, temp audio, etc.)
+tmp/
+temp/
